@@ -13,3 +13,5 @@ Será realizada(trocar para foi realizada após a reunião) uma reunião no dia 
 ## Backlog
 * Wiki: Planejamento da Sprint (1 pts)
 * Instalação do Ambiente (1 pts)
+* Estudar a arquitetura do monitoriaCIC (1 pts)
+* Estudar as Gems de teste que serão usadas nessa Sprint (1 pts)
