@@ -5,9 +5,9 @@
 * Data de conclusão: 
 * Pontos Planejados: X pts
 ## Pápeis
-* Scrum Master: @name
-* Product Owner: @name
-* Dev Team: @name, @name, @name
+* Scrum Master/Product Owner: @Cristiane
+* Dev Team 1: @Iago, @JoaoVictor
+* Dev Team 2: @Daniel, @Gabriella
 ## Planejamento da Sprint
 Será realizada(trocar para foi realizada após a reunião) uma reunião no dia (dd/mm) para gerar as User Stories e para setar o ambiente de desenvolvimento dos desenvolvedores, assim como para decidir o que cada desenvolvedor vai fazer nessa primeira Sprint. Também será decidido como será feita a política de branch do repositório.
 ## Backlog
