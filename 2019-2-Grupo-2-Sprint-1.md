@@ -17,3 +17,4 @@ Será realizada(trocar para foi realizada após a reunião) uma reunião no dia 
 * Estudar as Gems de teste (cucumber para teste de integração e RSpec para teste unitário) (1 pts)
 * Feature: Criar relatório de atendimentos(quebrar)
 * Feature: Criar relatório de atividades(quebrar)
+* Desenvolver os cenários de BDD(cucumber)
