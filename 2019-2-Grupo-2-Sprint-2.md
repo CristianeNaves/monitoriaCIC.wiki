@@ -5,10 +5,11 @@
 * Data de conclusão: 5/12/2019
 * Pontos Planejados: 
 ## Pápeis
-* Scrum Master/Product Owner: @Daniel-180039229
+* Scrum Master/Product Owner: 
+  -@Daniel-180039229
 * Dev Team 1: 
-   - @Iago-180018621 
-   - @JoaoVictor
+  - @Iago-180018621 
+  - @JoaoVictor
 * Dev Team 2: 
    - @Cristiane 
    - @Gabriella-170010988
