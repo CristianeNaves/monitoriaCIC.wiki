@@ -7,9 +7,11 @@
 ## Pápeis
 * Scrum Master/Product Owner: @Daniel-180039229
 * Dev Team 1: 
-   - @Iago180018621 
-  - @JoaoVictor
-* Dev Team 2: @Cristiane, @Gabriella
+   - @Iago-180018621 
+   - @JoaoVictor
+* Dev Team 2: 
+   - @Cristiane 
+   - @Gabriella-170010988
 ## Planejamento da Sprint
 Foi realizada uma reunião no dia 26/11 para setar o ambiente de desenvolvimento dos desenvolvedores e para decidir as tarefas de cada um.
 
