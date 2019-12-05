@@ -3,7 +3,7 @@
 * Número da sprint: 2
 * Data de início: 23/11/2019
 * Data de conclusão: 5/12/2019
-* Pontos Planejados:13 pts 
+* Pontos Planejados:14 pts 
 ## Pápeis
 * Scrum Master/Product Owner: 
    - @Daniel-18/0039229
@@ -20,6 +20,7 @@ Foi realizada uma reunião no dia 26/11 para setar o ambiente de desenvolvimento
 * Scrum Master 
   - Planejamento da Sprint (1 pts)
   - Setar o github(issues, wiki, etc) (1 pts)
+  - Arrumar editar atendimento (1pts )
 * Dev Team 1
   - Arrumar barra lateral do menu de atividades (1 pts) 
   - Fazer os testes da model do atividade (1 pts)
