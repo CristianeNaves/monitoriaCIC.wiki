@@ -6,7 +6,7 @@
 * Pontos Planejados: 
 ## Pápeis
 * Scrum Master/Product Owner: @Daniel-180039229
-* Dev Team 1: -  @Iago-180018621 
+* Dev Team 1: -  @Iago180018621 
               -  @JoaoVictor
 * Dev Team 2: @Cristiane, @Gabriella
 ## Planejamento da Sprint
