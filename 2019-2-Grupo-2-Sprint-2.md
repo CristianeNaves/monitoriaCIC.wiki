@@ -3,27 +3,30 @@
 * Número da sprint: 2
 * Data de início: 23/11/2019
 * Data de conclusão: 5/12/2019
-* Pontos Planejados: 
+* Pontos Planejados:11 pts 
 ## Pápeis
 * Scrum Master/Product Owner: 
-   - @Daniel-180039229
+   - @Daniel-18/0039229
 * Dev Team 1: 
-   - @Iago-180018621 
-   - @JoaoVictor
+   - @Iago-18/0018621 
+   - @JoaoVictor-
 * Dev Team 2: 
-   - @Cristiane 
-   - @Gabriella-170010988
+   - @Cristiane-15/0008023  
+   - @Gabriella-17/0010988
 ## Planejamento da Sprint
-Foi realizada uma reunião no dia 26/11 para setar o ambiente de desenvolvimento dos desenvolvedores e para decidir as tarefas de cada um.
+Foi realizada uma reunião no dia 26/11 para setar o ambiente de desenvolvimento dos desenvolvedores e para decidir as tarefas de cada um e definir o novo Scrum Master para esta sprint.
 
 ## Backlog
 * Planejamento da Sprint (2 pts)
 * Setar o github(issues, wiki, etc) (1 pts)
-* Instalação do Ambiente (2 pts)
-* Estudar a arquitetura do monitoriaCIC (1 pts)
-* Estudar as Gems de teste (cucumber para teste de integração e RSpec para teste unitário) (1 pts)
-* Feature: Criar o CRUD do Atendimento (1 pts)
-* Feature: Criar o relatório dos atendimentos (visualizar os atendimentos na dashboard) (2pts)
-* Feature: Criar o CRUD das Atividades (1 pts)
-* Feature: Criar o relatório das atividades (dashboard) (2pts)
-* Desenvolver os cenários de BDD(cucumber) (1 pts)
+* Arrumar barra lateral do menu de atendimento (1 pts)
+* Arrumar barra lateral do menu de atividades  (1 pts)
+* Configurar o rspec e o cucumber (2 pts)
+* Fazer os testes da model do atendimento (1 pts)
+* Fazer os testes da model do atividade(1 pts)
+* Fazer os testes da controller (2 pts)
+
+##  Funcionalidades que serão feitas na sprint 3
+* Arrumar o campo /motivo
+* Implementar mais testes de integracao
+* Refatoração e documentação do código.
