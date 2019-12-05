@@ -9,7 +9,7 @@
    - @Daniel-18/0039229
 * Dev Team 1: 
    - @Iago-18/0018621 
-   - @JoaoVictor-
+   - @JoaoVictor-18/0033816
 * Dev Team 2: 
    - @Cristiane-15/0008023  
    - @Gabriella-17/0010988
@@ -26,7 +26,7 @@ Foi realizada uma reunião no dia 26/11 para setar o ambiente de desenvolvimento
 * Fazer os testes da model do atividade(1 pts)
 * Fazer os testes da controller (2 pts)
 
-##  Funcionalidades que serão feitas na sprint 3
+##  Funcionalidades que serão feitas na Sprint 3
 * Arrumar o campo /motivo
 * Implementar mais testes de integracao
 * Refatoração e documentação do código.
