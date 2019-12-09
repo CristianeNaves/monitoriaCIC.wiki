@@ -7,10 +7,10 @@
 ## Pápeis
 * Scrum Master/Product Owner: 
    - @Gabriella-17/0010988
-* Equipe de desenvolvimento 1: 
+* Dev Team 1: 
    - @Iago-18/0018621 
    - @JoaoVictor-18/0033816
-* Equipe de desenvolvimento 2: 
+* Dev Team 2: 
    - @Cristiane-15/0008023 
    - @Daniel-18/0039229 
 ## Planejamento da Sprint
