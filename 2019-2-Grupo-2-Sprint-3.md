@@ -1,4 +1,4 @@
-# 2019-2-Grupo 2-Sprint 3
+# 2019-2-Grupo 2-Sprint 3 (Refatoramento)
 ## Resumo da Sprint
 * Número da sprint: 3
 * Data de início: 6/12/2019
