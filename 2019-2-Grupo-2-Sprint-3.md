@@ -3,7 +3,7 @@
 * Número da sprint: 3
 * Data de início: 06/12/2019
 * Data de conclusão: 12/12/2019
-* Pontos Planejados: 10 pts
+* Pontos Planejados: 14 pts
 ## Pápeis
 * Scrum Master/Product Owner: 
    - @Gabriella-17/0010988
@@ -14,4 +14,5 @@
    - @Cristiane-15/0008023 
    - @Daniel-18/0039229 
 ## Planejamento da Sprint
+Foi realizada uma reunião no dia 08/12/2019 para setar o ambiente de desenvolvimento dos desenvolvedores e para decidir as tarefas de cada um e definir o novo Scrum Master para esta sprint.
 ## Backlog
