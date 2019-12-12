@@ -17,11 +17,13 @@
 Foi realizada uma reunião no dia 08/12/2019 para setar o ambiente de desenvolvimento dos desenvolvedores e para decidir as tarefas de cada um e definir o novo Scrum Master para esta sprint.
 ## Backlog
 * Scrum Master 
-  - Planejamento da Sprint ( pts)
-  - Setar o github(issues, wiki, etc) ( pts)
+  - Planejamento da Sprint (1 pts)
+  - Setar o github(issues, wiki, etc) (1 pts)
 * Dev Team 1
-  - Arrumar o campo /motivo(parte de issue #1) ( pts)
-  - Arrumar um teste na brach develop ( pts) 
-  - Refatoração na brach atendimento ( pts) 
-  - Adicionar um botão de remover atendimento ( pts)
+  - Arrumar o campo /motivo(parte de issue #1) (1 pts)
+  - Arrumar um teste na brach develop (1 pts) 
+  - Refatoração na brach atendimento (1 pts) 
+  - Adicionar um botão de remover atendimento (1 pts)
+  - Testes Atendimento (1 pts) 
+  - Adicionar documentação (1 pts) 
 * Dev Team 2
