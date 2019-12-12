@@ -3,7 +3,7 @@
 * Número da sprint: 3
 * Data de início: 06/12/2019
 * Data de conclusão: 12/12/2019
-* Pontos Planejados: 14 pts
+* Pontos Planejados: 11 pts
 ## Pápeis
 * Scrum Master/Product Owner: 
    - @Gabriella-17/0010988
@@ -24,8 +24,6 @@ Foi realizada uma reunião no dia 08/12/2019 para setar o ambiente de desenvolvi
   - Adicionar documentação (2 pts)  
 * Dev Team 2
   - Arrumar um teste na branch develop (1 pts)
-  - Arrumar o campo /motivo(parte de issue #1) (1 pts)
-  - Adicionar um botão de remover atendimento (1 pts)
   - Adicionar documentação (2 pts) 
   - Refatoração na branch Atendimento (2 pts)
 
