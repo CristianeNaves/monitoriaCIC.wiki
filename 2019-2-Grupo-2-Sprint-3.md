@@ -20,13 +20,12 @@ Foi realizada uma reunião no dia 08/12/2019 para setar o ambiente de desenvolvi
   - Planejamento da Sprint (1 pts)
   - Setar o github(issues, wiki, etc) (1 pts)
 * Dev Team 1
-  - Refatoração na brach Atividade (1 pts)
-  - Adicionar documentação (1 pts)  
+  - Refatoração na brach Atividade (2 pts)
+  - Adicionar documentação (2 pts)  
 * Dev Team 2
+  - Arrumar um teste na brach develop (1 pts)
   - Arrumar o campo /motivo(parte de issue #1) (1 pts)
-  - Arrumar um teste na brach develop (1 pts) 
-  - Refatoração na brach Atendimento (1 pts) 
   - Adicionar um botão de remover atendimento (1 pts)
-  - Testes Atendimento (1 pts) 
-  - Adicionar documentação (1 pts)
+  - Adicionar documentação (2 pts) 
+  - Refatoração na brach Atendimento (2 pts)
 
