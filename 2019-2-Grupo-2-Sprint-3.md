@@ -23,7 +23,7 @@ Foi realizada uma reunião no dia 08/12/2019 para setar o ambiente de desenvolvi
   - Refatoração na brach Atividade (1 pts)
   - Adicionar documentação (1 pts)  
 * Dev Team 2
-- Arrumar o campo /motivo(parte de issue #1) (1 pts)
+  - Arrumar o campo /motivo(parte de issue #1) (1 pts)
   - Arrumar um teste na brach develop (1 pts) 
   - Refatoração na brach Atendimento (1 pts) 
   - Adicionar um botão de remover atendimento (1 pts)
