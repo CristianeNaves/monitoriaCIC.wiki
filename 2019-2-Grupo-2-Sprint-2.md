@@ -33,6 +33,7 @@ Foi realizada uma reunião no dia 26/11 para setar o ambiente de desenvolvimento
   - Fazer os testes da model do atendimento (1 pts) 
   - Fixes #94   relatorio de atendimentos(1 pts)
 ## Funcionalidades que serão feitas na Sprint 3
+* Nosso grupo participou das atividades na aula que tinha um ponto a mais na Sprint 3
 * Arrumar o campo /motivo(parte de issue #1)
 * Implementação de outros testes de integração
 * Refatoração e documentação do código.
